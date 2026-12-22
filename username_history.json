@@ -16878,7 +16878,9 @@
   },
   "9218276021": {
     "name": "Amba",
-    "history": []
+    "history": [
+      "ambtuka"
+    ]
   },
   "8867921751": {
     "name": "𝔂𝓪́𝓷𝓷𝔂𝔃 𝓭𝓮 𝓹𝓪𝓻𝓴𝓮𝓻 †",
@@ -18444,5 +18446,9 @@
     "history": [
       "Privetka3SG_bot"
     ]
+  },
+  "7052785578": {
+    "name": "COMPANY.ID",
+    "history": []
   }
 }
