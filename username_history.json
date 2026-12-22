@@ -16736,9 +16736,10 @@
     ]
   },
   "8431736790": {
-    "name": "PERDI (HANYA ORANG BIASA)",
+    "name": "Support Group -IB",
     "history": [
-      "Perdiganteng"
+      "Perdiganteng",
+      "GroupIB_Supportxx"
     ]
   },
   "9156088285": {
@@ -18580,6 +18581,10 @@
   },
   "6315475665": {
     "name": "Okta Mulyadi",
+    "history": []
+  },
+  "9056313718": {
+    "name": "Rezz",
     "history": []
   }
 }
