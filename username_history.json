@@ -18147,9 +18147,10 @@
     "history": []
   },
   "8744333458": {
-    "name": "QIEL",
+    "name": "Support CoinDesk Service",
     "history": [
-      "fXdazz"
+      "fXdazz",
+      "CoinDesk_Support750922"
     ]
   },
   "9254157261": {
@@ -18606,5 +18607,9 @@
     "history": [
       "Mattsay"
     ]
+  },
+  "8910176114": {
+    "name": "Rezz",
+    "history": []
   }
 }
