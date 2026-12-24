@@ -17613,7 +17613,9 @@
   },
   "5037260768": {
     "name": "Lestari Tanjung",
-    "history": []
+    "history": [
+      "cwi6507e4"
+    ]
   },
   "9012962251": {
     "name": "Danzz",
@@ -20969,5 +20971,9 @@
     "history": [
       "nixul_bot"
     ]
+  },
+  "6420836249": {
+    "name": ".",
+    "history": []
   }
 }
