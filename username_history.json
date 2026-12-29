@@ -709,8 +709,10 @@
     ]
   },
   "1072943826": {
-    "name": ">_ Saturn Store",
-    "history": []
+    "name": ">_ Saturn Official",
+    "history": [
+      "saturnstore_id"
+    ]
   },
   "1078967270": {
     "name": "King Stock",
@@ -23453,5 +23455,9 @@
     "history": [
       "Ozikeee"
     ]
+  },
+  "8208816426": {
+    "name": "Naver",
+    "history": []
   }
 }
